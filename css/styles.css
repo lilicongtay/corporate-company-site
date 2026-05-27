@@ -1,0 +1,149 @@
+/* css/styles.css
+   Theme: Brown / Earth tone
+*/
+
+:root{
+  --bg: #f6f2ef;
+  --card-bg: #fffaf6;
+  --text: #2b1f17;
+  --muted: #6b5a53;
+  --primary: #7f5539;
+  --primary-dark: #5a3a2a;
+  --accent: #c89b6a;
+  --border: #e6d9cf;
+  --success-bg: #eef6ec;
+}
+
+* { box-sizing: border-box; margin:0; padding:0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding-bottom: 40px;
+}
+.container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 22px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(43,31,23,0.06);
+  border: 1px solid var(--border);
+}
+header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.logo { display:flex; align-items:center; gap:12px; }
+.logo img { height:50px; width:auto; border-radius:6px; }
+.logo h2 { font-size:18px; color:var(--primary-dark); margin:0; }
+nav a {
+  display: inline-block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: var(--text-color);
+}
+
+nav a.btn {
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 4px;
+  padding: 10px 15px;
+  margin: 0; /* Xóa margin nếu có */
+  vertical-align: middle; /* Đảm bảo canh giữa */
+}
+.btn {
+  display:inline-block;
+  padding:9px 16px;
+  text-decoration:none;
+  background: linear-gradient(180deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  border-radius:8px;
+  box-shadow: 0 3px 0 rgba(0,0,0,0.08);
+  border: none;
+  cursor: pointer;
+  font-weight:700;
+}
+.btn[style] { box-shadow:none; }
+.btn:hover { transform: translateY(-1px); background: linear-gradient(180deg, var(--primary-dark), #402816); }
+.hero { margin:18px 0; display:flex; gap:20px; align-items:center; flex-wrap:wrap; }
+.hero img { width:40%; border-radius:10px; object-fit:cover; box-shadow: 0 6px 18px rgba(43,31,23,0.06); }
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.hero-media {
+  flex: 1;
+  max-width: 45%;
+}
+
+.hero-media video {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 50%;
+}
+
+.hero .hero-text { width:55%; }
+h1 { color: var(--primary-dark); margin-bottom:8px; font-size:28px; }
+h2, h3 { color: var(--primary-dark); margin-bottom:8px; }
+p { margin-bottom:12px; color:var(--muted); }
+.section { margin:18px 0; }
+ul { margin-left:18px; color:var(--muted); }
+ol { margin-left:18px; color:var(--muted); }
+.table { width:100%; border-collapse:collapse; margin:10px 0; background:transparent; }
+.table th, .table td { border:1px solid var(--border); padding:10px; text-align:left; }
+.table th { background: rgba(200,155,106,0.12); color:var(--primary-dark); }
+.form-row { margin-bottom:12px; }
+label { display:block; margin-bottom:6px; font-weight:700; color:var(--primary-dark); }
+input[type="text"], input[type="email"], select, textarea {
+  width:100%;
+  padding:10px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  background: #fff;
+  color:var(--text);
+  outline:none;
+}
+input:focus, textarea:focus, select:focus { box-shadow:0 6px 18px rgba(127,85,57,0.06); border-color:var(--accent); }
+.footer { text-align:center; margin-top:20px; color:var(--muted); font-size:14px; }
+.success-box { background: var(--success-bg); border:1px solid #d1e7cf; padding:14px; border-radius:8px; color:var(--text); }
+@media (max-width:880px){
+  .hero img { width:100%; }
+  .hero .hero-text { width:100%; }
+  header { flex-direction:column; align-items:flex-start; gap:8px; }
+  nav { display:flex; flex-wrap:wrap; gap:6px; }
+}
+a { color: var(--primary-dark); }
+.logo img {
+  height: 60px;
+  width: auto;
+}
+.services-wrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.services-text {
+  flex: 2;
+}
+
+.services-image {
+  flex: 1;
+  max-width: 300px;
+}
+
+.services-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
